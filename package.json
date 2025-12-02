@@ -1,0 +1,9 @@
+{
+  "name": "ory-kratos-jwks-poc",
+  "version": "1.0.0",
+  "dependencies": {
+    "@types/node": "^20.4.2",
+    "typescript": "^5.1.6",
+    "jose": "^6.1.2"
+  }
+}

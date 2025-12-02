@@ -1,0 +1,17 @@
+services:
+  ory-auth:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "4433:4433"
+      - "4434:4434"
+      - "4075:4075"
+    restart: unless-stopped
+    environment:
+      - DSN=memory
+      - LOG_LEVEL=trace
+    volumes:
+      - ./kratos.yml:/etc/config/kratos/kratos.yml
+      - ./identity.schema.json:/etc/config/kratos/identity.schema.json
+      - ./jwks.json:/etc/config/kratos/jwks.json
